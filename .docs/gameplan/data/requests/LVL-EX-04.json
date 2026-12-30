@@ -1,0 +1,52 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-EX-04",
+  "chapter": "CHP-04",
+  "site": "SITE-04",
+  "tier": "Expert",
+  "type": "echo",
+  "sample": false,
+  "title": "The Keeper's Last Page",
+  "client": "CH-10",
+  "unlock_after": "LVL-04-02",
+  "request_text": "I wrote letters for years and never signed one. Help me find the words for a last page that is also a beginning.",
+  "surface_problem": "Orrin's echo wants to finish the final page of the shop ledger before the Original Essence is brewed.",
+  "deeper_need": "A sincere goodbye that leaves room for whoever comes next.",
+  "rule": {
+    "required_essences": [
+      "Dream",
+      "Voice",
+      "Hush"
+    ],
+    "forbidden_essences": [
+      "Mirth"
+    ],
+    "temper": "Bright",
+    "slots": [
+      3,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-005",
+    "ING-021",
+    "ING-025"
+  ],
+  "alternate_solutions": [],
+  "teaches": "An optional Expert Echo Request with three Bright ingredients and a forbidden Mirth: this page is sincere, not a joke.",
+  "expected_minutes": 9,
+  "first_brew_3drop_target": 0.4,
+  "hints": {
+    "nudge": "Orrin needs Dream, Voice and Hush, all Bright, with no Mirth. Three notes, three ingredients, and a serious heart.",
+    "point": "Try Paper Moon for Dream and Bright, and Stage Hush for Hush and Bright.",
+    "plan": "Base: Paper Moon. Heart: Dawnbell. Finish: Stage Hush. All three are Bright; Dream, Voice and Hush are covered; Mirth is absent; three ingredients for three Essences = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-039",
+    "outro": "STB-040"
+  },
+  "music": "MUS-012",
+  "outcome": "Ink traces a quiet line across the ledger's last page and stops above a signature. Orrin signs it. The page stays open, as if waiting for someone else to write beneath him.",
+  "reward_text": "Echo page: The Keeper's Last Page. Unlocks an extra letter in the epilogue and a Journal entry; no ending is gated behind it."
+}

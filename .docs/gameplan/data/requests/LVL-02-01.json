@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-02-01",
+  "chapter": "CHP-02",
+  "site": "SITE-02",
+  "tier": "Medium",
+  "type": "story",
+  "sample": true,
+  "title": "Toby's Paper Boat",
+  "client": "CH-04",
+  "unlock_after": "LVL-01-03",
+  "request_text": "I had a dream once, about a paper boat and a kitchen sea. I'd like to remember the boy who dreamed it.",
+  "surface_problem": "Toby cannot recall a childhood dream that once felt important.",
+  "deeper_need": "He wants to believe wonder still belongs to him, not only to children.",
+  "rule": {
+    "required_essences": [
+      "Dream",
+      "Hush"
+    ],
+    "forbidden_essences": [
+      "Spark"
+    ],
+    "temper": "Cool",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-003",
+    "ING-022"
+  ],
+  "alternate_solutions": [],
+  "teaches": "New Essence Dream; reusing a Cool Hush ingredient from Chapter 1; a quiet dream should not be jolted awake.",
+  "expected_minutes": 8,
+  "first_brew_3drop_target": 0.7,
+  "hints": {
+    "nudge": "Toby needs Dream and Hush, blended Cool, with no Spark. A dream to keep, not a jolt.",
+    "point": "Try Moonlight Dust. It carries Dream and Cool.",
+    "plan": "Base: Moonlight Dust. Heart: Hushfern. Both are Cool; Dream and Hush are covered; Spark is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-009",
+    "outro": "STB-010"
+  },
+  "music": "MUS-005",
+  "outcome": "A paper boat folds itself out of a napkin. A ghost-blue kitchen sea ripples across the table, smells of toast, and then settles into the wood grain.",
+  "reward_text": "Recipe page: Moonlight Dust & Hushfern. Toby's Paper Boat appears in the Journal."
+}

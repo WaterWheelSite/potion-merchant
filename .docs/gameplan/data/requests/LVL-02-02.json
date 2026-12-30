@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-02-02",
+  "chapter": "CHP-02",
+  "site": "SITE-02",
+  "tier": "Medium",
+  "type": "story",
+  "sample": false,
+  "title": "A Morning Call for the Moon",
+  "client": "CH-08",
+  "unlock_after": "LVL-02-01",
+  "request_text": "I have kept the night so long, I forgot morning could be kind. Give me a voice and a spark, something bright to welcome it.",
+  "surface_problem": "The Sleeping Moon has held the night over Silverdream and will not wake.",
+  "deeper_need": "The Moon wants to open the Archive door without fearing what Orrin has hidden behind it.",
+  "rule": {
+    "required_essences": [
+      "Voice",
+      "Spark"
+    ],
+    "forbidden_essences": [
+      "Hush"
+    ],
+    "temper": "Bright",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-021",
+    "ING-016"
+  ],
+  "alternate_solutions": [],
+  "teaches": "Bright Temper and a forbidden Hush: some mornings should not be softened into sleep.",
+  "expected_minutes": 8,
+  "first_brew_3drop_target": 0.65,
+  "hints": {
+    "nudge": "The Moon needs Voice and Spark, blended Bright, with no Hush. It wants a call, not a lullaby.",
+    "point": "Try Dawnbell. It carries Voice and Bright.",
+    "plan": "Base: Dawnbell. Heart: Comet's First Step. Both are Bright; Voice and Spark are covered; Hush is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-011",
+    "outro": "STB-012"
+  },
+  "music": "MUS-005",
+  "outcome": "A single clear bell-note crosses the observatory. The Moon opens one silver eye, then the other. Below, a door in the floor that was never there yesterday swings open.",
+  "reward_text": "Recipe page: Dawnbell & Comet's First Step. The Quiet Archive stair is revealed; the Silverdream Library is open for browsing."
+}

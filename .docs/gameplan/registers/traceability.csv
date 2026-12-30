@@ -1,0 +1,305 @@
+entity_type,entity_id,requirement_id,design_id,system_id,component_id,asset_or_data_id,test_id,status,evidence
+Requirement,REQ-001,REQ-001,mechanics.md,SYS-003 / SYS-004,ResonanceEvaluator / CraftingService,see linked test entities,TC-CORE-001;TC-CORE-002;TC-CORE-003;TC-CORE-004;…,Specified — runtime execution HOLD,registers/requirements.md; 10 linked tests
+Requirement,REQ-002,REQ-002,mechanics.md,SYS-003 / SYS-004,ResonanceEvaluator / CraftingService,see linked test entities,TC-CORE-011;TC-CORE-012;TC-CORE-017;TC-CONT-003,Specified — runtime execution HOLD,registers/requirements.md; 4 linked tests
+Requirement,REQ-003,REQ-003,mechanics.md,SYS-003 / SYS-004,ResonanceEvaluator / CraftingService,see linked test entities,TC-CORE-016;TC-CORE-017;TC-CORE-018,Specified — runtime execution HOLD,registers/requirements.md; 3 linked tests
+Requirement,REQ-004,REQ-004,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,see linked test entities,TC-UI-010;TC-UI-020;TC-CORE-021;TC-CORE-022;…,Specified — runtime execution HOLD,registers/requirements.md; 6 linked tests
+Requirement,REQ-005,REQ-005,mechanics.md,SYS-003 / SYS-004,ResonanceEvaluator / CraftingService,see linked test entities,TC-UI-004;TC-UI-006;TC-CORE-013;TC-CORE-014;…,Specified — runtime execution HOLD,registers/requirements.md; 8 linked tests
+Requirement,REQ-006,REQ-006,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,see linked test entities,TC-UI-008;TC-UI-014;TC-CONT-008;TC-A11Y-018,Specified — runtime execution HOLD,registers/requirements.md; 4 linked tests
+Requirement,REQ-007,REQ-007,levels.md,SYS-002,ContentRepository / validate_content.py,see linked test entities,TC-CORE-001;TC-CORE-009;TC-CONT-001;TC-CONT-002;…,Specified — runtime execution HOLD,registers/requirements.md; 12 linked tests
+Requirement,REQ-008,REQ-008,narrative.md,SYS-008,StoryService / StoryOverlay,see linked test entities,TC-CONT-009;TC-NAR-001;TC-NAR-002;TC-NAR-003;…,Specified — runtime execution HOLD,registers/requirements.md; 8 linked tests
+Requirement,REQ-009,REQ-009,narrative.md,SYS-008,StoryService / StoryOverlay,see linked test entities,TC-UI-015;TC-CORE-005;TC-NAR-005;TC-ETH-005;…,Specified — runtime execution HOLD,registers/requirements.md; 5 linked tests
+Requirement,REQ-010,REQ-010,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,see linked test entities,TC-UI-001;TC-UI-012;TC-UI-013;TC-NAR-006;…,Specified — runtime execution HOLD,registers/requirements.md; 5 linked tests
+Requirement,REQ-011,REQ-011,economy.md,SYS-006,ProgressionService,see linked test entities,TC-UI-007;TC-UI-013;TC-CORE-018;TC-CONT-004;…,Specified — runtime execution HOLD,registers/requirements.md; 13 linked tests
+Requirement,REQ-012,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,see linked test entities,TC-UI-001;TC-UI-002;TC-UI-003;TC-UI-004;…,Specified — runtime execution HOLD,registers/requirements.md; 12 linked tests
+Requirement,REQ-013,REQ-013,art-assets.md,SYS-002,ArtPipeline / AssetRegister,see linked test entities,TC-ASSET-001;TC-ASSET-002;TC-ASSET-003;TC-ASSET-004;…,Specified — runtime execution HOLD,registers/requirements.md; 5 linked tests
+Requirement,REQ-014,REQ-014,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,see linked test entities,TC-ANM-001;TC-ANM-002;TC-ANM-003;TC-ANM-004;…,Specified — runtime execution HOLD,registers/requirements.md; 7 linked tests
+Requirement,REQ-015,REQ-015,animation-audio.md,SYS-011,AudioDirector,see linked test entities,TC-AUD-001;TC-AUD-002;TC-AUD-003;TC-AUD-004;…,Specified — runtime execution HOLD,registers/requirements.md; 9 linked tests
+Requirement,REQ-016,REQ-016,technical-plan.md,SYS-001..018,Application / Infrastructure / Presentation,see linked test entities,TC-CORE-007;TC-CORE-010;TC-PERF-005;TC-REL-005,Specified — runtime execution HOLD,registers/requirements.md; 4 linked tests
+Requirement,REQ-017,REQ-017,technical-plan.md,SYS-001..018,Application / Infrastructure / Presentation,see linked test entities,TC-UI-002;TC-UI-019;TC-CORE-015;TC-CORE-019;…,Specified — runtime execution HOLD,registers/requirements.md; 14 linked tests
+Requirement,REQ-018,REQ-018,technical-plan.md,SYS-012 / SYS-017,CameraRig / Profiler,see linked test entities,TC-PERF-001;TC-PERF-002;TC-PERF-003;TC-PERF-004;…,Specified — runtime execution HOLD,registers/requirements.md; 7 linked tests
+Requirement,REQ-019,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,see linked test entities,TC-UI-005;TC-UI-009;TC-UI-016;TC-UI-017;…,Specified — runtime execution HOLD,registers/requirements.md; 32 linked tests
+Requirement,REQ-020,REQ-020,accessibility-localization.md,SYS-015,LocalizationService / TMP,see linked test entities,TC-UI-018;TC-CONT-011;TC-A11Y-013;TC-A11Y-020,Specified — runtime execution HOLD,registers/requirements.md; 4 linked tests
+Requirement,REQ-021,REQ-021,analytics-privacy.md,SYS-013 / SYS-014,AnalyticsService / ConsentService,see linked test entities,TC-UI-011;TC-SAVE-010;TC-ETH-004;TC-ANL-001;…,Specified — runtime execution HOLD,registers/requirements.md; 8 linked tests
+Requirement,REQ-022,REQ-022,release-legal.md,SYS-017 / SYS-018,BuildPipeline / ReleaseChecklist,see linked test entities,TC-ASSET-004;TC-REL-001;TC-REL-002;TC-REL-003;…,Specified — runtime execution HOLD,registers/requirements.md; 6 linked tests
+Requirement,REQ-023,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit / ConsentService,see linked test entities,TC-UI-011;TC-CORE-024;TC-CONT-005;TC-NAR-007;…,Specified — runtime execution HOLD,registers/requirements.md; 11 linked tests
+Requirement,REQ-024,REQ-024,art-assets.md,SYS-002,ArtPipeline / AssetRegister,see linked test entities,TC-AUD-001;TC-ASSET-002,Specified — runtime execution HOLD,registers/requirements.md; 2 linked tests
+Requirement,REQ-025,REQ-025,test-notes.md,N/A — QA process,TestPlan / SmokeSuite,see linked test entities,TC-REL-004;TC-PT-001;TC-PT-002;TC-PT-003;…,Specified — runtime execution HOLD,registers/requirements.md; 5 linked tests
+Requirement,REQ-026,REQ-026,reuse-register.csv,N/A — tooling,ReuseAudit / unity-publishing-pipeline,see linked test entities,TC-REL-005,Specified — runtime execution HOLD,registers/requirements.md; 1 linked tests
+Requirement,REQ-027,REQ-027,economy.md,SYS-006 / SYS-013,ProgressionService / AnalyticsService,see linked test entities,TC-ETH-002;TC-ECO-001,Specified — runtime execution HOLD,registers/requirements.md; 2 linked tests
+Requirement,REQ-028,REQ-028,technical-plan.md,SYS-001..018,Application / Infrastructure / Presentation,see linked test entities,TC-UI-019;TC-CONT-012;TC-SAVE-003;TC-SAVE-004,Specified — runtime execution HOLD,registers/requirements.md; 4 linked tests
+Test,TC-UI-001,REQ-012;REQ-010,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-BOOT-01, SCR-MENU-01, SCR-MENU-02, SCR-HUB-01",TC-UI-001,Specified — P0; runtime HOLD,test-notes.md; UI / smoke; manual
+Test,TC-UI-002,REQ-012;REQ-017,technical-plan.md,SYS-009,SaveService,"SCR-MENU-02, SCR-POPUP-04",TC-UI-002,Specified — P0; runtime HOLD,test-notes.md; UI / save select; manual
+Test,TC-UI-003,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-POPUP-01..07, SCR-CRAFT-02",TC-UI-003,Specified — P1; runtime HOLD,test-notes.md; UI / back stack; manual
+Test,TC-UI-004,REQ-012;REQ-005,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-CRAFT-01, SCR-CRAFT-02",TC-UI-004,Specified — P0; runtime HOLD,test-notes.md; UI / debounce; automated
+Test,TC-UI-005,REQ-012;REQ-019,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,all screens,TC-UI-005,Specified — P1; runtime HOLD,test-notes.md; UI / layout matrix; manual
+Test,TC-UI-006,REQ-012;REQ-005,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-POPUP-01, settings",TC-UI-006,Specified — P0; runtime HOLD,test-notes.md; UI / lifecycle; manual
+Test,TC-UI-007,REQ-012;REQ-011,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-BOARD-01, LVL-01-01..04-03, LVL-EX-*",TC-UI-007,Specified — P1; runtime HOLD,test-notes.md; UI / request board; manual
+Test,TC-UI-008,REQ-012;REQ-006,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-REQUEST-01, STB-001..040",TC-UI-008,Specified — P1; runtime HOLD,test-notes.md; UI / request card; manual
+Test,TC-UI-009,REQ-012;REQ-019,mechanics.md,SYS-004,CraftingService / ResonanceRingView,"SCR-CRAFT-01, OBJ-001..005",TC-UI-009,Specified — P0; runtime HOLD,test-notes.md; UI / crafting layout; manual
+Test,TC-UI-010,REQ-004,mechanics.md,SYS-005,HintService / HintPanel,"SCR-CRAFT-02, SCR-CRAFT-01",TC-UI-010,Specified — P1; runtime HOLD,test-notes.md; UI / hint panel; manual
+Test,TC-UI-011,REQ-021;REQ-023,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-POPUP-05, settings",TC-UI-011,Specified — P0; runtime HOLD,test-notes.md; UI / consent; manual + automated
+Test,TC-UI-012,REQ-010,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-RESULT-02, AST-ENV-SHOP-R1..R4",TC-UI-012,Specified — P1; runtime HOLD,test-notes.md; UI / chapter restoration; manual
+Test,TC-UI-013,REQ-010;REQ-011,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-JOURNAL-01..03,TC-UI-013,Specified — P1; runtime HOLD,test-notes.md; UI / Journal; manual
+Test,TC-UI-014,REQ-006,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-POPUP-03, LVL-01-01",TC-UI-014,Specified — P1; runtime HOLD,test-notes.md; UI / How to Play; manual
+Test,TC-UI-015,REQ-009,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,"SCR-STORY-05, SCR-POPUP-04, SCR-STORY-06",TC-UI-015,Specified — P0; runtime HOLD,test-notes.md; UI / final choice; manual
+Test,TC-UI-016,REQ-019,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,all screens,TC-UI-016,Specified — P0; runtime HOLD,test-notes.md; UI / keyboard-only; manual
+Test,TC-UI-017,REQ-019,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,all screens,TC-UI-017,Specified — P0; runtime HOLD,test-notes.md; UI / gamepad-only; manual
+Test,TC-UI-018,REQ-019;REQ-020,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,all screens,TC-UI-018,Specified — P1; runtime HOLD,test-notes.md; UI / 150% text + pseudo-loc; manual
+Test,TC-UI-019,REQ-028;REQ-017,mechanics.md,SYS-004 / SYS-009,CraftingService / SaveService,"SCR-POPUP-06, save fixtures",TC-UI-019,Specified — P0; runtime HOLD,test-notes.md; UI / error recovery; manual + automated
+Test,TC-UI-020,REQ-004;REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-07,TC-UI-020,Specified — P1; runtime HOLD,test-notes.md; UI / toast + assist; manual + automated
+Test,TC-CORE-001,REQ-001;REQ-007,mechanics.md,SYS-003,ResonanceEvaluator,all LVL-* canonical solutions,TC-CORE-001,Specified — P0; runtime HOLD,test-notes.md; Rule engine; automated
+Test,TC-CORE-002,REQ-001,mechanics.md,SYS-003,ResonanceEvaluator,"LVL-01-01, ING-001/006/007/018/022",TC-CORE-002,Specified — P0; runtime HOLD,test-notes.md; Rule engine; automated
+Test,TC-CORE-003,REQ-001,mechanics.md,SYS-003,ResonanceEvaluator,"LVL-01-01, ING-001, ING-007",TC-CORE-003,Specified — P0; runtime HOLD,test-notes.md; Rule engine; automated
+Test,TC-CORE-004,REQ-001,mechanics.md,SYS-003,ResonanceEvaluator,"LVL-01-03, ING-022, ING-014, ING-018",TC-CORE-004,Specified — P0; runtime HOLD,test-notes.md; Rule engine; automated
+Test,TC-CORE-005,REQ-001;REQ-009,mechanics.md,SYS-003,ResonanceEvaluator,"LVL-03-02, LVL-04-01, LVL-04-03",TC-CORE-005,Specified — P0; runtime HOLD,test-notes.md; Rule engine; automated
+Test,TC-CORE-006,REQ-019,mechanics.md,SYS-001,IntentRouter / ListeningLensView,"SCR-EXP-01/02, settings",TC-CORE-006,Specified — P1; runtime HOLD,test-notes.md; Input / hold-free; manual + automated
+Test,TC-CORE-007,REQ-001;REQ-016,GAME-DESIGN.md,SYS-012,Application services,ResonanceEvaluator,TC-CORE-007,Specified — P0; runtime HOLD,test-notes.md; Determinism; automated
+Test,TC-CORE-008,REQ-001,mechanics.md,SYS-003,ResonanceEvaluator,LVL-01-01,TC-CORE-008,Specified — P0; runtime HOLD,test-notes.md; Rule engine; automated
+Test,TC-CORE-009,REQ-001;REQ-007,mechanics.md,SYS-003,ResonanceEvaluator,all LVL-* alternates,TC-CORE-009,Specified — P0; runtime HOLD,test-notes.md; Rule engine; automated
+Test,TC-CORE-010,REQ-001;REQ-016,GAME-DESIGN.md,SYS-012,Application services,ResonanceEvaluator,TC-CORE-010,Specified — P0; runtime HOLD,test-notes.md; Determinism; automated
+Test,TC-CORE-011,REQ-002,mechanics.md,SYS-004,CraftingService / ResonanceRingView,"SCR-CRAFT-01, OBJ-002",TC-CORE-011,Specified — P1; runtime HOLD,test-notes.md; Crafting / duplicates; manual + automated
+Test,TC-CORE-012,REQ-001;REQ-002,mechanics.md,SYS-004,CraftingService / ResonanceRingView,"SCR-CRAFT-01, OBJ-003",TC-CORE-012,Specified — P1; runtime HOLD,test-notes.md; Crafting / slot limits; manual + automated
+Test,TC-CORE-013,REQ-005,mechanics.md,SYS-004 / SYS-009,CraftingService / SaveService,"SCR-CRAFT-01, SYS-08",TC-CORE-013,Specified — P0; runtime HOLD,test-notes.md; Recovery / fizzle; automated + manual
+Test,TC-CORE-014,REQ-005,mechanics.md,SYS-004 / SYS-009,CraftingService / SaveService,"SCR-CRAFT-01, SYS-05/06",TC-CORE-014,Specified — P0; runtime HOLD,test-notes.md; Recovery / Decant lock; automated
+Test,TC-CORE-015,REQ-005;REQ-017,mechanics.md,SYS-004 / SYS-009,CraftingService / SaveService,"SYS-06, SCR-CRAFT-01",TC-CORE-015,Specified — P0; runtime HOLD,test-notes.md; Recovery / background; manual + automated
+Test,TC-CORE-016,REQ-003,mechanics.md,SYS-007,ExcursionService / TraceView,"SCR-EXP-01/02, OBJ-007",TC-CORE-016,Specified — P0; runtime HOLD,test-notes.md; Excursion / Listen; automated + manual
+Test,TC-CORE-017,REQ-002;REQ-003,mechanics.md,SYS-007,ExcursionService / TraceView,"OBJ-007, SYS-07",TC-CORE-017,Specified — P1; runtime HOLD,test-notes.md; Excursion / idempotency; automated
+Test,TC-CORE-018,REQ-003;REQ-011,mechanics.md,SYS-007,ExcursionService / TraceView,"OBJ-009, SHARD-01..08",TC-CORE-018,Specified — P2; runtime HOLD,test-notes.md; Excursion / collectible; automated + manual
+Test,TC-CORE-019,REQ-005;REQ-017,mechanics.md,SYS-004 / SYS-009,CraftingService / SaveService,"SYS-05, slot save",TC-CORE-019,Specified — P0; runtime HOLD,test-notes.md; Persistence / draft; automated + manual
+Test,TC-CORE-020,REQ-005,mechanics.md,SYS-004,CraftingService / ResonanceRingView,"SCR-CRAFT-01, OBJ-003",TC-CORE-020,Specified — P1; runtime HOLD,test-notes.md; Crafting / removal; automated
+Test,TC-CORE-021,REQ-004,mechanics.md,SYS-005,HintService / HintPanel,"SCR-CRAFT-02, SYS-005",TC-CORE-021,Specified — P1; runtime HOLD,test-notes.md; Hints / Nudge; automated + manual
+Test,TC-CORE-022,REQ-004,mechanics.md,SYS-005,HintService / HintPanel,"SCR-CRAFT-02, SYS-005",TC-CORE-022,Specified — P1; runtime HOLD,test-notes.md; Hints / Point; automated
+Test,TC-CORE-023,REQ-004,mechanics.md,SYS-005,HintService / HintPanel,"SCR-CRAFT-02, SYS-005",TC-CORE-023,Specified — P1; runtime HOLD,test-notes.md; Hints / Plan; automated + manual
+Test,TC-CORE-024,REQ-004;REQ-023,mechanics.md,SYS-005,HintService / HintPanel,"SCR-CRAFT-01/02, SCR-POPUP-07",TC-CORE-024,Specified — P1; runtime HOLD,test-notes.md; Hints / assist; automated + manual
+Test,TC-CONT-001,REQ-007,levels.md,SYS-002,ContentRepository / validate_content.py,16 LVL-*,TC-CONT-001,Specified — P0; runtime HOLD,test-notes.md; Content / scope; automated
+Test,TC-CONT-002,REQ-007,levels.md,SYS-002,ContentRepository / validate_content.py,"16 LVL-*, 25 ING-*",TC-CONT-002,Specified — P0; runtime HOLD,test-notes.md; Content / solutions; automated
+Test,TC-CONT-003,REQ-007;REQ-002,levels.md,SYS-002,ContentRepository / validate_content.py,"ING-*, LVL-*",TC-CONT-003,Specified — P0; runtime HOLD,test-notes.md; Content / availability; automated
+Test,TC-CONT-004,REQ-007;REQ-011,levels.md,SYS-002,ContentRepository / validate_content.py,"LVL-* unlock_after, UNL-*",TC-CONT-004,Specified — P0; runtime HOLD,test-notes.md; Content / unlock graph; automated
+Test,TC-CONT-005,REQ-011;REQ-023,levels.md,SYS-002,ContentRepository / validate_content.py,"RES-01..05, economy",TC-CONT-005,Specified — P0; runtime HOLD,test-notes.md; Content / free completion; manual + automated
+Test,TC-CONT-006,REQ-007,levels.md,SYS-002,ContentRepository / validate_content.py,levels.md §2,TC-CONT-006,Specified — P1; runtime HOLD,test-notes.md; Content / curve; manual
+Test,TC-CONT-007,REQ-007,levels.md,SYS-002,ContentRepository / validate_content.py,validators,TC-CONT-007,Specified — P0; runtime HOLD,test-notes.md; Content / negative fixtures; automated
+Test,TC-CONT-008,REQ-006,levels.md,SYS-002,ContentRepository / validate_content.py,"LVL-01-01..04-01, STB-001..024",TC-CONT-008,Specified — P1; runtime HOLD,test-notes.md; Content / tutorial; manual
+Test,TC-CONT-009,REQ-008;REQ-007,levels.md,SYS-002,ContentRepository / validate_content.py,"16 LVL-*, STB-001..040",TC-CONT-009,Specified — P1; runtime HOLD,test-notes.md; Content / vignettes; automated + manual
+Test,TC-CONT-010,REQ-007;REQ-011,levels.md,SYS-002,ContentRepository / validate_content.py,25 ING-*,TC-CONT-010,Specified — P1; runtime HOLD,test-notes.md; Content / ingredient archive; automated
+Test,TC-CONT-011,REQ-020;REQ-012,levels.md,SYS-002,ContentRepository / validate_content.py,localization tables,TC-CONT-011,Specified — P0; runtime HOLD,test-notes.md; Content / keys; automated
+Test,TC-CONT-012,REQ-007;REQ-028,levels.md,SYS-002,ContentRepository / validate_content.py,"levels.md §7, feature flags",TC-CONT-012,Specified — P1; runtime HOLD,test-notes.md; Content / rollback; manual + automated
+Test,TC-SAVE-001,REQ-017,technical-plan.md,SYS-009,SaveService,"SYS-009, slots 1–3",TC-SAVE-001,Specified — P0; runtime HOLD,test-notes.md; Save / fresh; automated + manual
+Test,TC-SAVE-002,REQ-017,technical-plan.md,SYS-009,SaveService,SYS-009,TC-SAVE-002,Specified — P0; runtime HOLD,test-notes.md; Save / atomic; automated
+Test,TC-SAVE-003,REQ-017;REQ-028,technical-plan.md,SYS-009,SaveService,"SYS-009, SCR-POPUP-07",TC-SAVE-003,Specified — P0; runtime HOLD,test-notes.md; Save / write failure; automated + manual
+Test,TC-SAVE-004,REQ-017;REQ-028,technical-plan.md,SYS-009,SaveService,"SYS-009, SCR-POPUP-06",TC-SAVE-004,Specified — P0; runtime HOLD,test-notes.md; Save / corruption; automated + manual
+Test,TC-SAVE-005,REQ-017,technical-plan.md,SYS-009,SaveService,SYS-009,TC-SAVE-005,Specified — P1; runtime HOLD,test-notes.md; Save / newer schema; automated
+Test,TC-SAVE-006,REQ-017,technical-plan.md,SYS-009,SaveService,"SYS-009, migration",TC-SAVE-006,Specified — P1; runtime HOLD,test-notes.md; Save / migration; automated
+Test,TC-SAVE-007,REQ-017,technical-plan.md,SYS-009,SaveService,"SYS-009, SYS-010",TC-SAVE-007,Specified — P1; runtime HOLD,test-notes.md; Save / rapid writes; automated
+Test,TC-SAVE-008,REQ-017;REQ-011,technical-plan.md,SYS-009,SaveService,"SYS-009, slots",TC-SAVE-008,Specified — P1; runtime HOLD,test-notes.md; Save / clock; manual + automated
+Test,TC-SAVE-009,REQ-017;REQ-011,technical-plan.md,SYS-009,SaveService,SYS-009,TC-SAVE-009,Specified — P2; runtime HOLD,test-notes.md; Save / reinstall; manual
+Test,TC-SAVE-010,REQ-017;REQ-021;REQ-019,technical-plan.md,SYS-009,SaveService,"SYS-010, settings.json",TC-SAVE-010,Specified — P1; runtime HOLD,test-notes.md; Save / settings; automated + manual
+Test,TC-NAR-001,REQ-008,narrative.md,SYS-008,StoryService / StoryOverlay,STB-001..STB-040,TC-NAR-001,Specified — P1; runtime HOLD,test-notes.md; Narrative / structure; automated
+Test,TC-NAR-002,REQ-008,narrative.md,SYS-008,StoryService / StoryOverlay,"CH-01..CH-11, ANM-CH-*, SFX-CH-*",TC-NAR-002,Specified — P1; runtime HOLD,test-notes.md; Narrative / cast coverage; automated + manual
+Test,TC-NAR-003,REQ-008,narrative.md,SYS-008,StoryService / StoryOverlay,CH-01..CH-11,TC-NAR-003,Specified — P1; runtime HOLD,test-notes.md; Narrative / character arc; manual
+Test,TC-NAR-004,REQ-008;REQ-019,narrative.md,SYS-008,StoryService / StoryOverlay,"SCR-STORY-01, STB-*",TC-NAR-004,Specified — P0; runtime HOLD,test-notes.md; Narrative / accessibility; manual
+Test,TC-NAR-005,REQ-009;REQ-008,narrative.md,SYS-008,StoryService / StoryOverlay,"SCR-STORY-05/06, STB-027..032",TC-NAR-005,Specified — P0; runtime HOLD,test-notes.md; Narrative / endings; manual + automated
+Test,TC-NAR-006,REQ-008;REQ-010,narrative.md,SYS-008,StoryService / StoryOverlay,"mystery boxes, R1–R5, STB-*",TC-NAR-006,Specified — P1; runtime HOLD,test-notes.md; Narrative / continuity; manual + automated
+Test,TC-NAR-007,REQ-008;REQ-023,narrative.md,SYS-008,StoryService / StoryOverlay,"copy, story, UI",TC-NAR-007,Specified — P0; runtime HOLD,test-notes.md; Narrative / tone; automated + manual
+Test,TC-ANM-001,REQ-014,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,"ANM-* (157), sheets (13)",TC-ANM-001,Specified — P1; runtime HOLD,test-notes.md; Animation / coverage; automated
+Test,TC-ANM-002,REQ-014,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,"ANM-CRAFT-*, ANM-EXP-*",TC-ANM-002,Specified — P0; runtime HOLD,test-notes.md; Animation / triggers; automated + manual
+Test,TC-ANM-003,REQ-014,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,"ANM-UI-001..020, ANM-UI-005",TC-ANM-003,Specified — P1; runtime HOLD,test-notes.md; Animation / buttons; manual + automated
+Test,TC-ANM-004,REQ-014;REQ-019,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,"all ANM rows, AccessibilitySettings",TC-ANM-004,Specified — P0; runtime HOLD,test-notes.md; Animation / reduced motion; manual + automated
+Test,TC-ANM-005,REQ-014,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,ANM-AMB-001..047,TC-ANM-005,Specified — P2; runtime HOLD,test-notes.md; Animation / ambient; manual + automated
+Test,TC-ANM-006,REQ-014,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,"AST-VFX-001..007, ANM-FX-001..007",TC-ANM-006,Specified — P2; runtime HOLD,test-notes.md; Animation / VFX pooling; automated + manual
+Test,TC-AUD-001,REQ-015;REQ-024,animation-audio.md,SYS-011,AudioDirector,"60 SFX bases, 101 variants, 15 MUS",TC-AUD-001,Specified — P1; runtime HOLD,test-notes.md; Audio / coverage; automated
+Test,TC-AUD-002,REQ-015,animation-audio.md,SYS-011,AudioDirector,"SFX-CRAFT-*, SFX-EXP-*, SFX-CH-*",TC-AUD-002,Specified — P1; runtime HOLD,test-notes.md; Audio / trigger + variants; automated
+Test,TC-AUD-003,REQ-015;REQ-014,animation-audio.md,SYS-011,AudioDirector,SFX-RWD-001/005/006/009/010/011,TC-AUD-003,Specified — P1; runtime HOLD,test-notes.md; Audio / quiet dip + stacking; automated + manual
+Test,TC-AUD-004,REQ-015,animation-audio.md,SYS-011,AudioDirector,"MUS-002/003/004..014, SFX-RWD-001",TC-AUD-004,Specified — P1; runtime HOLD,test-notes.md; Audio / adaptive; manual + automated
+Test,TC-AUD-005,REQ-015;REQ-019,animation-audio.md,SYS-011,AudioDirector,"AudioMixer, settings",TC-AUD-005,Specified — P0; runtime HOLD,test-notes.md; Audio / mixer + sound-off; manual + automated
+Test,TC-AUD-006,REQ-015,animation-audio.md,SYS-011,AudioDirector,"SYS-011, lifecycle",TC-AUD-006,Specified — P1; runtime HOLD,test-notes.md; Audio / focus + faults; automated + manual
+Test,TC-AUD-007,REQ-015;REQ-019,animation-audio.md,SYS-011,AudioDirector,"HAP-001..004, settings",TC-AUD-007,Specified — P1; runtime HOLD,test-notes.md; Audio / haptics; automated + manual
+Test,TC-AUD-008,REQ-015,animation-audio.md,SYS-011,AudioDirector,all audio masters,TC-AUD-008,Specified — P1; runtime HOLD,test-notes.md; Audio / loudness + loops; manual + tool
+Test,TC-A11Y-001,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,tokens,TC-A11Y-001,Specified — P0; runtime HOLD,test-notes.md; A11Y / contrast; automated + manual
+Test,TC-A11Y-002,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,Essence/Temper/forbidden UI,TC-A11Y-002,Specified — P0; runtime HOLD,test-notes.md; A11Y / colourblind; manual + automated
+Test,TC-A11Y-003,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"all screens, 16 requests",TC-A11Y-003,Specified — P0; runtime HOLD,test-notes.md; A11Y / sound-off; manual
+Test,TC-A11Y-004,REQ-019;REQ-015,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,60 SFX bases,TC-A11Y-004,Specified — P0; runtime HOLD,test-notes.md; A11Y / substitutes; automated + manual
+Test,TC-A11Y-005,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"AccessibilitySettings, all ANM",TC-A11Y-005,Specified — P0; runtime HOLD,test-notes.md; A11Y / reduced motion; manual
+Test,TC-A11Y-006,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,palette variant,TC-A11Y-006,Specified — P1; runtime HOLD,test-notes.md; A11Y / colourblind palette; manual
+Test,TC-A11Y-007,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,settings text size,TC-A11Y-007,Specified — P1; runtime HOLD,test-notes.md; A11Y / text scaling; manual
+Test,TC-A11Y-008,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"UI labels, live regions",TC-A11Y-008,Specified — P0; runtime HOLD,test-notes.md; A11Y / screen reader; manual
+Test,TC-A11Y-009,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,all UI,TC-A11Y-009,Specified — P0; runtime HOLD,test-notes.md; A11Y / keyboard-only; manual
+Test,TC-A11Y-010,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"ANM-FX-*, ANM-CRAFT-014, ANM-SCR-008..010",TC-A11Y-010,Specified — P0; runtime HOLD,test-notes.md; A11Y / photosensitivity; manual + tool
+Test,TC-A11Y-011,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"SCR-CRAFT-01, SCR-POPUP-07",TC-A11Y-011,Specified — P1; runtime HOLD,test-notes.md; A11Y / announcements; manual
+Test,TC-A11Y-012,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,all interactive bounds,TC-A11Y-012,Specified — P1; runtime HOLD,test-notes.md; A11Y / hit targets; automated + manual
+Test,TC-A11Y-013,REQ-019;REQ-020,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,all copy,TC-A11Y-013,Specified — P2; runtime HOLD,test-notes.md; A11Y / readability; manual
+Test,TC-A11Y-014,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,High Contrast mode,TC-A11Y-014,Specified — P1; runtime HOLD,test-notes.md; A11Y / high contrast; manual
+Test,TC-A11Y-015,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,Settings haptics,TC-A11Y-015,Specified — P1; runtime HOLD,test-notes.md; A11Y / haptics toggle; manual + automated
+Test,TC-A11Y-016,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"Hold-free Listen, custom controls",TC-A11Y-016,Specified — P1; runtime HOLD,test-notes.md; A11Y / motor; manual + automated
+Test,TC-A11Y-017,REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,all UI,TC-A11Y-017,Specified — P0; runtime HOLD,test-notes.md; A11Y / gamepad-only; manual
+Test,TC-A11Y-018,REQ-019;REQ-006,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,LVL-01-01 tutorial,TC-A11Y-018,Specified — P0; runtime HOLD,test-notes.md; A11Y / tutorial; manual
+Test,TC-A11Y-019,REQ-019;REQ-005,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"Pause, quit, focus loss",TC-A11Y-019,Specified — P0; runtime HOLD,test-notes.md; A11Y / safe pause; manual + automated
+Test,TC-A11Y-020,REQ-020;REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,"localization tables, fonts",TC-A11Y-020,Specified — P1; runtime HOLD,test-notes.md; A11Y / localization; automated + manual
+Test,TC-PERF-001,REQ-018,technical-plan.md,SYS-012 / SYS-017,CameraRig / Profiler,"Hub, Excursion, Craft, Finale",TC-PERF-001,Specified — P1; runtime HOLD,test-notes.md; Performance / FPS; automated + manual
+Test,TC-PERF-002,REQ-018,technical-plan.md,SYS-012 / SYS-017,CameraRig / Profiler,"Boot, Addressables groups",TC-PERF-002,Specified — P1; runtime HOLD,test-notes.md; Performance / memory + loading; automated + manual
+Test,TC-PERF-003,REQ-018,technical-plan.md,SYS-012 / SYS-017,CameraRig / Profiler,"Crafting, UI, Addressables",TC-PERF-003,Specified — P1; runtime HOLD,test-notes.md; Performance / GC + unload; automated
+Test,TC-PERF-004,REQ-018,technical-plan.md,SYS-012 / SYS-017,CameraRig / Profiler,whole game,TC-PERF-004,Specified — P1; runtime HOLD,test-notes.md; Performance / soak; manual + automated
+Test,TC-PERF-005,REQ-018;REQ-016,technical-plan.md,SYS-012 / SYS-017,CameraRig / Profiler,Input/focus lifecycle,TC-PERF-005,Specified — P2; runtime HOLD,test-notes.md; Performance / responsiveness; manual + tool
+Test,TC-PERF-006,REQ-018;REQ-012,technical-plan.md,SYS-012 / SYS-017,CameraRig / Profiler,display settings,TC-PERF-006,Specified — P2; runtime HOLD,test-notes.md; Performance / display toggles; manual
+Test,TC-ASSET-001,REQ-013,art-assets.md,SYS-002,ArtPipeline / AssetRegister,231 AST rows,TC-ASSET-001,Specified — P1; runtime HOLD,test-notes.md; Assets / register; automated
+Test,TC-ASSET-002,REQ-013;REQ-024,art-assets.md,SYS-002,ArtPipeline / AssetRegister,asset-engine.md,TC-ASSET-002,Specified — P1; runtime HOLD,test-notes.md; Assets / prompts; automated
+Test,TC-ASSET-003,REQ-013,art-assets.md,SYS-002,ArtPipeline / AssetRegister,sampled visual assets,TC-ASSET-003,Specified — P1; runtime HOLD,test-notes.md; Assets / visual review; manual
+Test,TC-ASSET-004,REQ-013;REQ-022,art-assets.md,SYS-002,ArtPipeline / AssetRegister,"licence register, 7 captures",TC-ASSET-004,Specified — P1; runtime HOLD,test-notes.md; Assets / provenance; manual + automated
+Test,TC-ASSET-005,REQ-013;REQ-018,art-assets.md,SYS-002,ArtPipeline / AssetRegister,"atlases, Addressables",TC-ASSET-005,Specified — P2; runtime HOLD,test-notes.md; Assets / import + memory; automated + manual
+Test,TC-REL-001,REQ-022,release-legal.md,SYS-017 / SYS-018,BuildPipeline / ReleaseChecklist,POL-001..POL-010,TC-REL-001,Specified — P1; runtime HOLD,test-notes.md; Release / policies; manual
+Test,TC-REL-002,REQ-022,release-legal.md,SYS-017 / SYS-018,BuildPipeline / ReleaseChecklist,"store copy, assets",TC-REL-002,Specified — P1; runtime HOLD,test-notes.md; Release / store; manual
+Test,TC-REL-003,REQ-022,release-legal.md,SYS-017 / SYS-018,BuildPipeline / ReleaseChecklist,"age rating, privacy, licences, IP",TC-REL-003,Specified — P1; runtime HOLD,test-notes.md; Release / legal; manual
+Test,TC-REL-004,REQ-025;REQ-022,release-legal.md,SYS-017 / SYS-018,BuildPipeline / ReleaseChecklist,production plan,TC-REL-004,Specified — P1; runtime HOLD,test-notes.md; Release / production; manual
+Test,TC-REL-005,REQ-026;REQ-016,release-legal.md,SYS-017 / SYS-018,BuildPipeline / ReleaseChecklist,"reuse-register, release artifact",TC-REL-005,Specified — P0; runtime HOLD,test-notes.md; Release / reuse + strip; automated + manual
+Test,TC-ETH-001,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit / ConsentService,ethics-audit.md,TC-ETH-001,Specified — P0; runtime HOLD,test-notes.md; Ethics / audit; automated + manual
+Test,TC-ETH-002,REQ-023;REQ-027,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit / ConsentService,UI/config/copy,TC-ETH-002,Specified — P0; runtime HOLD,test-notes.md; Ethics / forbidden features; automated + manual
+Test,TC-ETH-003,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit / ConsentService,playtest questionnaire,TC-ETH-003,Specified — P1; runtime HOLD,test-notes.md; Ethics / Thank You Test; manual
+Test,TC-ETH-004,REQ-021;REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit / ConsentService,consent flow,TC-ETH-004,Specified — P0; runtime HOLD,test-notes.md; Ethics / consent; manual + automated
+Test,TC-ETH-005,REQ-009;REQ-011;REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit / ConsentService,"endings, free completion",TC-ETH-005,Specified — P0; runtime HOLD,test-notes.md; Ethics / autonomy; manual + automated
+Test,TC-ANL-001,REQ-021,analytics-privacy.md,SYS-013 / SYS-014,AnalyticsService / ConsentService,ANL-001..024,TC-ANL-001,Specified — P1; runtime HOLD,test-notes.md; Analytics / schema; automated
+Test,TC-ANL-002,REQ-021,analytics-privacy.md,SYS-013 / SYS-014,AnalyticsService / ConsentService,"SYS-013/014, SCR-POPUP-05",TC-ANL-002,Specified — P0; runtime HOLD,test-notes.md; Analytics / pre-consent; automated + manual
+Test,TC-ANL-003,REQ-021,analytics-privacy.md,SYS-013 / SYS-014,AnalyticsService / ConsentService,SYS-013,TC-ANL-003,Specified — P1; runtime HOLD,test-notes.md; Analytics / queue; automated
+Test,TC-ANL-004,REQ-021,analytics-privacy.md,SYS-013 / SYS-014,AnalyticsService / ConsentService,"SYS-013/014, settings",TC-ANL-004,Specified — P0; runtime HOLD,test-notes.md; Analytics / withdrawal + reset; automated + manual
+Test,TC-ANL-005,REQ-021;REQ-022,analytics-privacy.md,SYS-013 / SYS-014,AnalyticsService / ConsentService,"events, logs, saves",TC-ANL-005,Specified — P0; runtime HOLD,test-notes.md; Analytics / PII; automated
+Test,TC-ECO-001,REQ-011;REQ-027,economy.md,SYS-006,ProgressionService,"economy.md, UI",TC-ECO-001,Specified — P0; runtime HOLD,test-notes.md; Economy / no currency; automated + manual
+Test,TC-ECO-002,REQ-011;REQ-023,economy.md,SYS-006,ProgressionService,"16 LVL-*, 25 ING-*, SHARD-01..08",TC-ECO-002,Specified — P0; runtime HOLD,test-notes.md; Economy / free completion; manual + automated
+Test,TC-ECO-003,REQ-011;REQ-010,economy.md,SYS-006,ProgressionService,"UNL-*, R1–R5, cabinet, Journal",TC-ECO-003,Specified — P1; runtime HOLD,test-notes.md; Economy / progression; manual + automated
+Test,TC-ECO-004,REQ-011;REQ-009,economy.md,SYS-006,ProgressionService,"LVL-*, SCR-JOURNAL-03, final choice",TC-ECO-004,Specified — P1; runtime HOLD,test-notes.md; Economy / integrity; automated + manual
+Test,TC-PT-001,REQ-025,test-notes.md,N/A — external protocol,PlaytestProtocol,prototype,TC-PT-001,Specified — P0; runtime HOLD,test-notes.md; Playtest / Round 1; manual
+Test,TC-PT-002,REQ-025;REQ-019,accessibility-localization.md,SYS-016,AccessibilitySettings / SettingsService,prototype/vertical slice,TC-PT-002,Specified — P1; runtime HOLD,test-notes.md; Playtest / accessibility; manual
+Test,TC-PT-003,REQ-025;REQ-007,levels.md,SYS-002,ContentRepository / validate_content.py,vertical slice / Round 2,TC-PT-003,Specified — P1; runtime HOLD,test-notes.md; Playtest / content; manual
+Test,TC-PT-004,REQ-025;REQ-023,test-notes.md,N/A — external protocol,PlaytestProtocol,vertical slice / Round 2,TC-PT-004,Specified — P1; runtime HOLD,test-notes.md; Playtest / Thank You Test; manual
+Content,LVL-01-01,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-01-01;ING-001;ING-006,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-01-01.json; tier=Tutorial; sample=True
+Content,LVL-01-02,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-01-02;ING-019;ING-018,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-01-02.json; tier=Easy; sample=True
+Content,LVL-01-03,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-01-03;ING-022;ING-014,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-01-03.json; tier=Medium; sample=False
+Content,LVL-02-01,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-02-01;ING-003;ING-022,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-02-01.json; tier=Medium; sample=True
+Content,LVL-02-02,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-02-02;ING-021;ING-016,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-02-02.json; tier=Medium; sample=False
+Content,LVL-02-03,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-02-03;ING-004;ING-007,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-02-03.json; tier=Hard; sample=True
+Content,LVL-03-01,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-03-01;ING-009;ING-002,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-03-01.json; tier=Medium; sample=False
+Content,LVL-03-02,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-03-02;ING-010;ING-017;ING-024,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-03-02.json; tier=Hard; sample=False
+Content,LVL-03-03,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-03-03;ING-014;ING-012,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-03-03.json; tier=Expert; sample=True
+Content,LVL-04-01,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-04-01;ING-013;ING-011;ING-021,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-04-01.json; tier=Expert; sample=False
+Content,LVL-04-02,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-04-02;ING-020;ING-017,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-04-02.json; tier=Hard; sample=False
+Content,LVL-04-03,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-04-03;ING-001;ING-003;ING-009;ING-013,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-04-03.json; tier=Finale; sample=True
+Content,LVL-EX-01,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-EX-01;ING-002;ING-007,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-EX-01.json; tier=Relax; sample=True
+Content,LVL-EX-02,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-EX-02;ING-013;ING-008,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-EX-02.json; tier=Bonus; sample=True
+Content,LVL-EX-03,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-EX-03;ING-019;ING-006,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-EX-03.json; tier=Hard; sample=False
+Content,LVL-EX-04,REQ-007;REQ-001,levels.md,SYS-002 / SYS-003 / SYS-004,ContentRepository / CraftingService,LVL-EX-04;ING-005;ING-021;ING-025,TC-CONT-001;TC-CONT-002;TC-CORE-001,Specified — data validator PASS; runtime HOLD,data/requests/LVL-EX-04.json; tier=Expert; sample=False
+Screen,SCR-BOOT-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-BOOT-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Splash & Loading
+Screen,SCR-MENU-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-MENU-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Main Menu
+Screen,SCR-MENU-02,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-MENU-02,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Save Select
+Screen,SCR-MENU-03,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-MENU-03,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Credits
+Screen,SCR-HUB-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-HUB-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Shop Hub
+Screen,SCR-BOARD-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-BOARD-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Request Board
+Screen,SCR-REQUEST-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-REQUEST-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Request Card Overlay
+Screen,SCR-CRAFT-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-CRAFT-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Crafting Lab
+Screen,SCR-CRAFT-02,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-CRAFT-02,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Hint Panel
+Screen,SCR-RESULT-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-RESULT-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Request Summary
+Screen,SCR-RESULT-02,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-RESULT-02,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Chapter Card & Restoration
+Screen,SCR-EXP-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-EXP-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Excursion Explore HUD
+Screen,SCR-EXP-02,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-EXP-02,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Listen & Vignette Overlay
+Screen,SCR-MAP-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-MAP-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Site Travel Map
+Screen,SCR-JOURNAL-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-JOURNAL-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Journal — Requests
+Screen,SCR-JOURNAL-02,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-JOURNAL-02,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Journal — Ingredients
+Screen,SCR-JOURNAL-03,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-JOURNAL-03,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Journal — Story & Echoes
+Screen,SCR-STORY-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-STORY-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Story Beat Dialogue Overlay
+Screen,SCR-STORY-05,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-STORY-05,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Final Choice
+Screen,SCR-STORY-06,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-STORY-06,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Ending & Epilogue
+Screen,SCR-POPUP-01,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-01,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Pause
+Screen,SCR-POPUP-02,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-02,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Settings
+Screen,SCR-POPUP-03,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-03,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; How to Play
+Screen,SCR-POPUP-04,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-04,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Confirm Dialog
+Screen,SCR-POPUP-05,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-05,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Consent & Privacy
+Screen,SCR-POPUP-06,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-06,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Error Recovery
+Screen,SCR-POPUP-07,REQ-012,screens-and-ui.md,SYS-012,ScreenStack / PopupStack / FocusRouter,SCR-POPUP-07,TC-UI-001,Specified — runtime HOLD,screens-and-ui.md; Toast Layer
+Reward,DM-001,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-001,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Ingredient picked
+Reward,DM-002,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-002,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Ingredient snapped to slot
+Reward,DM-003,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-003,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Ingredient removed / swapped
+Reward,DM-004,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-004,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Memory Trace gathered
+Reward,DM-005,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-005,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Hint panel opens / clarity
+Reward,DM-006,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-006,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Soft Fizzle comfort
+Reward,DM-007,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-007,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,"reward-map.md; Valid brew — 1 Dewdrop ""Answered"""
+Reward,DM-008,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-008,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,"reward-map.md; Clean brew — 2 Dewdrops ""Clean"""
+Reward,DM-009,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-009,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Resonant brew — 3 Dewdrops
+Reward,DM-010,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-010,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Decant pour ritual
+Reward,DM-011,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-011,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Request outcome vignette climax
+Reward,DM-012,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-012,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Dewdrop seal fills in Summary
+Reward,DM-013,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-013,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; New Journal page
+Reward,DM-014,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-014,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Chapter restoration reveal
+Reward,DM-015,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-015,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Original Essence forms
+Reward,DM-016,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-016,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Ending card and epilogue
+Reward,DM-017,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-017,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Echo Shard collected
+Reward,DM-018,REQ-014;REQ-023,reward-map.md,SYS-011 / SYS-012,RewardPresenter / AudioDirector,DM-018,TC-AUD-002;TC-AUD-003;TC-ANM-002,Specified — runtime HOLD,reward-map.md; Keepsake Cabinet lights
+EthicsAudit,ETH-001,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-001,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-01`
+EthicsAudit,ETH-002,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-002,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-03`
+EthicsAudit,ETH-003,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-003,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-01`
+EthicsAudit,ETH-004,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-004,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-04`
+EthicsAudit,ETH-005,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-005,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-05`
+EthicsAudit,ETH-006,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-006,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-06`
+EthicsAudit,ETH-007,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-007,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-06`
+EthicsAudit,ETH-008,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-008,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-09`
+EthicsAudit,ETH-009,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-009,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-04`
+EthicsAudit,ETH-010,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-010,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-15`
+EthicsAudit,ETH-011,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-011,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-10`
+EthicsAudit,ETH-012,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-012,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-06`
+EthicsAudit,ETH-013,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-013,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-08`
+EthicsAudit,ETH-014,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-014,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-16`
+EthicsAudit,ETH-015,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-015,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-08`
+EthicsAudit,ETH-016,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-016,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-06`
+EthicsAudit,ETH-017,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-017,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-12`
+EthicsAudit,ETH-018,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-018,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-04`
+EthicsAudit,ETH-019,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-019,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-16`
+EthicsAudit,ETH-020,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-020,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-21`
+EthicsAudit,ETH-021,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-021,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-03`
+EthicsAudit,ETH-022,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-022,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-10`
+EthicsAudit,ETH-023,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-023,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-12`
+EthicsAudit,ETH-024,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-024,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-19`
+EthicsAudit,ETH-025,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-025,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-16`
+EthicsAudit,ETH-026,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-026,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-21`
+EthicsAudit,ETH-027,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-027,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-06`
+EthicsAudit,ETH-028,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-028,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-04`
+EthicsAudit,ETH-029,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-029,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-02`
+EthicsAudit,ETH-030,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-030,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-01`
+EthicsAudit,ETH-031,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-031,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-19`
+EthicsAudit,ETH-032,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-032,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-21`
+EthicsAudit,ETH-033,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-033,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-08`
+EthicsAudit,ETH-034,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-034,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-03`
+EthicsAudit,ETH-035,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-035,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-10`
+EthicsAudit,ETH-036,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-036,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-13`
+EthicsAudit,ETH-037,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-037,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-08`
+EthicsAudit,ETH-038,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-038,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-19`
+EthicsAudit,ETH-039,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-039,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-20`
+EthicsAudit,ETH-040,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-040,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-20`
+EthicsAudit,ETH-041,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-041,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-18`
+EthicsAudit,ETH-042,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-042,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-07`
+EthicsAudit,ETH-043,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-043,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-17`
+EthicsAudit,ETH-044,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-044,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-07`
+EthicsAudit,ETH-045,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-045,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-11`
+EthicsAudit,ETH-046,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-046,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-14`
+EthicsAudit,ETH-047,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-047,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-05`
+EthicsAudit,ETH-048,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-048,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-10`
+EthicsAudit,ETH-049,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-049,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-07`
+EthicsAudit,ETH-050,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-050,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-18`
+EthicsAudit,ETH-051,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-051,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-06`
+EthicsAudit,ETH-052,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-052,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-08`
+EthicsAudit,ETH-053,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-053,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-04`
+EthicsAudit,ETH-054,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-054,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-03`
+EthicsAudit,ETH-055,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-055,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-21`
+EthicsAudit,ETH-056,REQ-023,ethics-audit.md,SYS-012 / SYS-013,EthicsAudit,ETH-056,TC-ETH-001,PASS (design) — RC re-audit HOLD,ethics-audit.md; `EQ-21`
+Unlock,UNL-001,REQ-011,economy.md,SYS-006,ProgressionService,UNL-001,TC-ECO-003,Specified — runtime HOLD,economy.md; Hub SITE-00; SITE-01 Lantern Quay & Whispering Verge; LVL-0…
+Unlock,UNL-002,REQ-011,economy.md,SYS-006,ProgressionService,UNL-002,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-01-02
+Unlock,UNL-003,REQ-011,economy.md,SYS-006,ProgressionService,UNL-003,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-01-03
+Unlock,UNL-004,REQ-011,economy.md,SYS-006,ProgressionService,UNL-004,TC-ECO-003,Specified — runtime HOLD,economy.md; Chapter 1 card; R1 Rain Garden overlay; SITE-02 + 4 Ch.2 tr…
+Unlock,UNL-005,REQ-011,economy.md,SYS-006,ProgressionService,UNL-005,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-02-02
+Unlock,UNL-006,REQ-011,economy.md,SYS-006,ProgressionService,UNL-006,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-02-03
+Unlock,UNL-007,REQ-011,economy.md,SYS-006,ProgressionService,UNL-007,TC-ECO-003,Specified — runtime HOLD,economy.md; Chapter 2 card; R2 Moon Loft Library; SITE-03 + 7 Ch.3 trac…
+Unlock,UNL-008,REQ-011,economy.md,SYS-006,ProgressionService,UNL-008,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-03-02
+Unlock,UNL-009,REQ-011,economy.md,SYS-006,ProgressionService,UNL-009,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-03-03
+Unlock,UNL-010,REQ-011,economy.md,SYS-006,ProgressionService,UNL-010,TC-ECO-003,Specified — runtime HOLD,economy.md; Chapter 3 card; R3 Ember Hearth Laboratory; SITE-04 + 6 Ch.…
+Unlock,UNL-011,REQ-011,economy.md,SYS-006,ProgressionService,UNL-011,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-04-02; LVL-EX-02
+Unlock,UNL-012,REQ-011,economy.md,SYS-006,ProgressionService,UNL-012,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-04-03 Finale; LVL-EX-04; SITE-05 Quiet Archive
+Unlock,UNL-013,REQ-011,economy.md,SYS-006,ProgressionService,UNL-013,TC-ECO-003,Specified — runtime HOLD,economy.md; LVL-04-03 four-Keepsake tray
+Unlock,UNL-014,REQ-011,economy.md,SYS-006,ProgressionService,UNL-014,TC-ECO-003,Specified — runtime HOLD,economy.md; Ending A / Ending B; epilogue; R5 Between Window; post-game…
+Unlock,UNL-015,REQ-011,economy.md,SYS-006,ProgressionService,UNL-015,TC-ECO-003,Specified — runtime HOLD,economy.md; Keepsake Cabinet final glow (4 of 4 Keepsakes)
+AssetFamily,AST-* (231),REQ-013;REQ-024,art-assets.md,SYS-002,ArtPipeline,data/asset-register.csv,TC-ASSET-001;TC-ASSET-002;TC-ASSET-003,Specified — prompt coverage PASS; candidate review HOLD,"asset-engine.md §1, §5; data/asset-register.csv"
+AudioFamily,SFX-* (60/101) + MUS-* (15),REQ-015;REQ-024,animation-audio.md,SYS-011,AudioDirector,animation-audio.md §4–5,TC-AUD-001;TC-AUD-002;TC-AUD-008,Specified — prompt coverage PASS; audio production/QA HOLD,asset-engine.md §3–4
+AnimationFamily,ANM-* (157),REQ-014;REQ-024,animation-audio.md,SYS-012,SpriteAnimator / ParallaxStage,animation-audio.md §2,TC-ANM-001;TC-ANM-002,Specified — prompt coverage PASS; runtime HOLD,"asset-engine.md §2, §6"

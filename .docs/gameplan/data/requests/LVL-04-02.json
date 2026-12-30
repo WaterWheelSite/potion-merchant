@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-04-02",
+  "chapter": "CHP-04",
+  "site": "SITE-04",
+  "tier": "Hard",
+  "type": "story",
+  "sample": false,
+  "title": "The Bow That Never Came",
+  "client": "CH-09",
+  "unlock_after": "LVL-04-01",
+  "request_text": "I was the understudy. Then the lights went out before my bow. Could you find me a voice that still knows how to say 'here I am'?",
+  "surface_problem": "Lark, the theatre's last understudy, never got to take her final bow.",
+  "deeper_need": "She wants to be seen without needing to disappear afterward.",
+  "rule": {
+    "required_essences": [
+      "Voice",
+      "Spark"
+    ],
+    "forbidden_essences": [
+      "Hush"
+    ],
+    "temper": "Warm",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-020",
+    "ING-017"
+  ],
+  "alternate_solutions": [],
+  "teaches": "Cross-chapter Warm pair: new Curtain Call with old Cinderheart. Forbidden Hush keeps the theatre from staying silent.",
+  "expected_minutes": 11,
+  "first_brew_3drop_target": 0.5,
+  "hints": {
+    "nudge": "Lark needs Voice and Spark, blended Warm, with no Hush. She needs a cue, not a curtain of silence.",
+    "point": "Try Curtain Call. It carries Voice and Warm Temper.",
+    "plan": "Base: Curtain Call. Heart: Cinderheart. Both are Warm; Voice and Spark are covered; Hush is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-025",
+    "outro": "STB-026"
+  },
+  "music": "MUS-008",
+  "outcome": "Lark steps into a spotlight made of dust. She bows. The empty chairs fill with soft, warm ghost-light, clapping like rain on a roof. Backstage, a sealed archive door swings open.",
+  "reward_text": "Recipe page: Curtain Call & Cinderheart. The Quiet Archive opens. Echo Request EX-04 unlocked; Finale LVL-04-03 available."
+}

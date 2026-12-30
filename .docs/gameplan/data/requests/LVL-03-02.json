@@ -1,0 +1,52 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-03-02",
+  "chapter": "CHP-03",
+  "site": "SITE-03",
+  "tier": "Hard",
+  "type": "story",
+  "sample": false,
+  "title": "A Rest with a Pilot Light",
+  "client": "CH-06",
+  "unlock_after": "LVL-03-01",
+  "request_text": "I gave my last sigh to melt the pass. Now I am only tired. Brew me a rest that still has a pilot light.",
+  "surface_problem": "Ember the Ancient Dragon is exhausted after giving his last sigh to save Frostmere.",
+  "deeper_need": "He needs rest that does not feel like being put out; he still wants a reason to wake.",
+  "rule": {
+    "required_essences": [
+      "Warmth",
+      "Spark",
+      "Hush"
+    ],
+    "forbidden_essences": [
+      "Rain"
+    ],
+    "temper": "Warm",
+    "slots": [
+      3,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-010",
+    "ING-017",
+    "ING-024"
+  ],
+  "alternate_solutions": [],
+  "teaches": "First three-Essence request: every ingredient must pull its weight; all three Warm ingredients cover Warmth, Spark and Hush.",
+  "expected_minutes": 10,
+  "first_brew_3drop_target": 0.5,
+  "hints": {
+    "nudge": "Ember needs Warmth, Spark and Hush, all Warm, with no Rain. Three notes, three ingredients.",
+    "point": "Try Embertear for Warmth, and Emberquiet for Hush. Both are Warm.",
+    "plan": "Base: Embertear. Heart: Cinderheart. Finish: Emberquiet. All three are Warm; Warmth, Spark and Hush are covered; Rain is absent; three ingredients for three Essences = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-018",
+    "outro": "STB-019"
+  },
+  "music": "MUS-006",
+  "outcome": "Ember curls around a small hearth that glows steady and low. His breathing slows. In the morning, he will wake warm enough to teach Nico how to keep it lit.",
+  "reward_text": "Recipe page: Embertear, Cinderheart & Emberquiet. The Dragon's Rest hearth becomes a recurring shop visitor."
+}

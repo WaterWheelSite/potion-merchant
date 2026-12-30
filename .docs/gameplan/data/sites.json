@@ -1,0 +1,91 @@
+{
+  "schema_version": "sites/1",
+  "sites": [
+    {
+      "id": "SITE-00",
+      "name": "The Wayward Bottle",
+      "chapter": "ALL",
+      "kind": "shop hub"
+    },
+    {
+      "id": "SITE-01",
+      "name": "Lantern Quay & Whispering Verge",
+      "chapter": "CHP-01",
+      "kind": "excursion"
+    },
+    {
+      "id": "SITE-02",
+      "name": "Silverdream Observatory",
+      "chapter": "CHP-02",
+      "kind": "excursion"
+    },
+    {
+      "id": "SITE-03",
+      "name": "Dragon's Rest & Frostmere",
+      "chapter": "CHP-03",
+      "kind": "excursion"
+    },
+    {
+      "id": "SITE-04",
+      "name": "Gaiety Theatre & Floating Isles",
+      "chapter": "CHP-04",
+      "kind": "excursion"
+    },
+    {
+      "id": "SITE-05",
+      "name": "The Quiet Archive & Heartspring",
+      "chapter": "CHP-04",
+      "kind": "finale"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "CHP-01",
+      "name": "The Rain That Never Landed",
+      "site": "SITE-01",
+      "requests": [
+        "LVL-01-01",
+        "LVL-01-02",
+        "LVL-01-03"
+      ],
+      "keepsake": "ING-001",
+      "restoration": "R1"
+    },
+    {
+      "id": "CHP-02",
+      "name": "The Moon's Quiet Shadow",
+      "site": "SITE-02",
+      "requests": [
+        "LVL-02-01",
+        "LVL-02-02",
+        "LVL-02-03"
+      ],
+      "keepsake": "ING-003",
+      "restoration": "R2"
+    },
+    {
+      "id": "CHP-03",
+      "name": "The Ember Beneath the Mountain",
+      "site": "SITE-03",
+      "requests": [
+        "LVL-03-01",
+        "LVL-03-02",
+        "LVL-03-03"
+      ],
+      "keepsake": "ING-009",
+      "restoration": "R3"
+    },
+    {
+      "id": "CHP-04",
+      "name": "The Theatre of Small Laughs",
+      "site": "SITE-04",
+      "requests": [
+        "LVL-04-01",
+        "LVL-04-02",
+        "LVL-04-03"
+      ],
+      "keepsake": "ING-013",
+      "restoration": "R4"
+    }
+  ]
+}

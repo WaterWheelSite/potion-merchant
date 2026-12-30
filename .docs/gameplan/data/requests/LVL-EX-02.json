@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-EX-02",
+  "chapter": "CHP-04",
+  "site": "SITE-04",
+  "tier": "Bonus",
+  "type": "bonus",
+  "sample": true,
+  "title": "The Festival of Small Things",
+  "client": "CH-07",
+  "unlock_after": "LVL-04-01",
+  "request_text": "The isles want a festival. Small things: kites, soup, bad songs. Something silly that still feels like home.",
+  "surface_problem": "The Floating Isles want to hold a festival of ordinary, silly things.",
+  "deeper_need": "Celebrate the small and unpolished, not a grand display.",
+  "rule": {
+    "required_essences": [
+      "Mirth",
+      "Root"
+    ],
+    "forbidden_essences": [
+      "Hush"
+    ],
+    "temper": "Bright",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-013",
+    "ING-008"
+  ],
+  "alternate_solutions": [],
+  "teaches": "A Bonus spectacle: Bright Mirth with Bright Root; the rowdiest brew in the game still has a gentle purpose. No gating reward.",
+  "expected_minutes": 7,
+  "first_brew_3drop_target": 0.7,
+  "hints": {
+    "nudge": "The festival needs Mirth and Root, blended Bright, with no Hush. Silly and bright, rooted like home.",
+    "point": "Try Echo of Laughter for Mirth and Bright. Bramblecrown is the Bright Root.",
+    "plan": "Base: Echo of Laughter. Heart: Bramblecrown. Both are Bright; Mirth and Root are covered; Hush is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-037",
+    "outro": "STB-038"
+  },
+  "music": "MUS-008",
+  "outcome": "Lanterns string themselves between the isles. Kites shaped like soup pots and bad songs drift upward. Even Bram brings a blanket from the shop roof.",
+  "reward_text": "Echo page: The Festival of Small Things. The Festival Lanterns overlay appears on the Floating Isles; extra festival lines join the epilogue."
+}

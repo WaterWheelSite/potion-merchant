@@ -1,0 +1,58 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-04-01",
+  "chapter": "CHP-04",
+  "site": "SITE-04",
+  "tier": "Expert",
+  "type": "story",
+  "sample": false,
+  "title": "The Whole Laugh",
+  "client": "CH-07",
+  "unlock_after": "LVL-03-03",
+  "request_text": "I came down to the old theatre. I want the whole laugh, the kind that makes other people laugh with you.",
+  "surface_problem": "Morrow wants to laugh properly for the first time.",
+  "deeper_need": "He wants laughter that includes other people, not a private trick.",
+  "rule": {
+    "required_essences": [
+      "Mirth",
+      "Warmth",
+      "Voice"
+    ],
+    "forbidden_essences": [
+      "Hush"
+    ],
+    "temper": "Bright",
+    "slots": [
+      3,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-013",
+    "ING-011",
+    "ING-021"
+  ],
+  "alternate_solutions": [
+    [
+      "ING-015",
+      "ING-011",
+      "ING-021"
+    ]
+  ],
+  "teaches": "Three-Essence Bright Temper; two Mirth ingredients can both work when the rest of the brew supplies Bright. Laughter shared aloud needs Voice as well as Mirth and Warmth.",
+  "expected_minutes": 11,
+  "first_brew_3drop_target": 0.45,
+  "hints": {
+    "nudge": "Morrow needs Mirth, Warmth and Voice, blended Bright, with no Hush. Three notes, three ingredients.",
+    "point": "Start with Echo of Laughter for Mirth and Bright. Gigglebell can replace it if the other two are Bright.",
+    "plan": "Base: Echo of Laughter. Heart: First Candle. Finish: Dawnbell. All three are Bright; Mirth, Warmth and Voice are covered; Hush is absent; three ingredients for three Essences = 3 Dewdrops. Gigglebell + First Candle + Dawnbell is also 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-023",
+    "outro": "STB-024"
+  },
+  "music": "MUS-008",
+  "outcome": "Morrow laughs. The old theatre roof lifts like a hat. Golden motes drift out over the floating isles, and flowers open along every hanging root.",
+  "reward_text": "Recipe page: Echo of Laughter, First Candle & Dawnbell. The Floating Isles bloom. Echo Request EX-02 (Bonus) unlocked."
+}

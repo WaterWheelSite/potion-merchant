@@ -1,0 +1,48 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-01-01",
+  "chapter": "CHP-01",
+  "site": "SITE-01",
+  "tier": "Tutorial",
+  "type": "story",
+  "sample": true,
+  "title": "The Withering Wood",
+  "client": "CH-03",
+  "unlock_after": "START",
+  "request_text": "My wood has forgotten how to grow. Could you bottle the first rain for it?",
+  "surface_problem": "Willa's forest has not put out new growth since the long drought.",
+  "deeper_need": "She needs permission for the forest to change, not a perfect copy of what it was.",
+  "rule": {
+    "required_essences": [
+      "Rain",
+      "Root"
+    ],
+    "forbidden_essences": [],
+    "temper": "Cool",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-001",
+    "ING-006"
+  ],
+  "alternate_solutions": [],
+  "teaches": "Essence coverage, Temper matching, Base/Heart slots and the 3-Dewdrop minimal clean brew.",
+  "expected_minutes": 6,
+  "first_brew_3drop_target": 0.95,
+  "hints": {
+    "nudge": "Willa needs Rain and Root, blended Cool. One ingredient remembers falling water; one remembers home.",
+    "point": "Start with Bottle of First Rain. It carries Rain and Cool.",
+    "plan": "Base: Bottle of First Rain. Heart: Hearthseed. Both are Cool, so the Temper is Cool; Rain and Root are covered; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-002",
+    "outro": "STB-003"
+  },
+  "music": "MUS-004",
+  "outcome": "Silver rain falls over the Withering Wood. A green shoot breaks through the old bark, and Willa laughs in surprise.",
+  "reward_text": "Recipe page: First Rain & Hearthseed. Tutorial complete; Willa becomes a recurring visitor."
+}

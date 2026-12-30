@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-02-03",
+  "chapter": "CHP-02",
+  "site": "SITE-02",
+  "tier": "Hard",
+  "type": "story",
+  "sample": true,
+  "title": "The Last Page of Toby's Sketchbook",
+  "client": "CH-04",
+  "unlock_after": "LVL-02-02",
+  "request_text": "My old sketchbook ends on a blank page. Can you brew an ending that feels like home, not a trick?",
+  "surface_problem": "Toby has carried an unfinished sketchbook since childhood and cannot write its last page.",
+  "deeper_need": "An ending that feels like a doorway, not a twist or a loss.",
+  "rule": {
+    "required_essences": [
+      "Dream",
+      "Root"
+    ],
+    "forbidden_essences": [
+      "Spark"
+    ],
+    "temper": "Warm",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-004",
+    "ING-007"
+  ],
+  "alternate_solutions": [],
+  "teaches": "Warm Temper; two Dream ingredients look similar but have different Tempers; home is a Warm Root, not a Bright trick.",
+  "expected_minutes": 9,
+  "first_brew_3drop_target": 0.55,
+  "hints": {
+    "nudge": "Toby needs Dream and Root, blended Warm, with no Spark. The dream here is a lullaby, not a sudden idea.",
+    "point": "Try Lullaby Quill. It carries Dream and Warm Temper.",
+    "plan": "Base: Lullaby Quill. Heart: Threshold Stone. Both are Warm; Dream and Root are covered; Spark is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-013",
+    "outro": "STB-014"
+  },
+  "music": "MUS-005",
+  "outcome": "On the blank page, ink draws a small boat pulling into a lit doorway. Toby signs the corner. The observatory windows brighten, and a second letter slides from the sketchbook's spine.",
+  "reward_text": "Chapter 2 complete. Shop restoration R2: the Moon Loft Library opens. Second letter: 'I am keeping what is precious.' Echo Request EX-01 is hinted for later."
+}

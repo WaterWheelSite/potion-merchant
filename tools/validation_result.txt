@@ -1,0 +1,37 @@
+Potion Merchant host-side validation result
+Date: 2026-12-30
+Scope: host validators only; no Unity build, runtime tests, playtests, legal review, trademark clearance or generated-asset review exists.
+
+wrote 25 ingredients, 6 sites and 16 requests
+Potion Merchant content validation
+====================================
+ingredients: 25 | requests: 16 | full samples: 8
+samples: LVL-01-01, LVL-01-02, LVL-02-01, LVL-02-03, LVL-03-03, LVL-04-03, LVL-EX-01, LVL-EX-02
+
+PASS - 0 errors. Resonance Crafting rule checks, canonical solutions, unlocks and scope counts pass.
+Asset build counts: {"anims": 157, "captures": 7, "chars": 43, "env": 47, "fonts": 2, "haptics": 4, "ingredients": 25, "music": 15, "objects": 20, "procedural_anims": 144, "sfx_bases": 60, "sfx_variants": 101, "sheets": 13, "source_only": 157, "store": 3, "total_generated": 360, "ui": 86, "vfx": 7, "visual_nonstore": 228}
+prompt check failures: 0
+wrote data/asset-register.csv (231 visual rows), asset-engine.md (599 lines), animation-audio.md (357 lines)
+wrote 22 reuse rows to C:\Work\Game-dev\potion-merchant\.docs\gameplan\reuse-register.csv
+wrote ethics-audit.md with 56 ETH rows covering 21 EQ questions
+wrote traceability.csv (304 rows) and id-registry.md (1174 lines); tests parsed: 141
+
+=== tools/validate_package.py ===
+Potion Merchant package validation
+======================================
+INFO: deliverables expected: 33 present/expected, 4 N/A files absent
+INFO: content data: 16 requests, 25 ingredients, 8 full samples
+INFO: requirements: 28; tests: 141; tests with requirement links: 141
+INFO: traceability rows: 304 (Requirement 28, Test 141)
+INFO: asset-engine generated rows: 360; source-only rows: 157
+INFO: asset-register rows: 231
+INFO: ASM IDs defined: 24
+INFO: DEC IDs defined: 18
+INFO: OQ IDs defined: 8
+INFO: RSK IDs defined: 16
+INFO: POL IDs defined: 11
+INFO: ETH IDs defined: 56
+INFO: DM IDs defined: 18
+
+PASS - 0 errors, 0 warning(s).
+Scope: design package, registers, content data, asset/prompt coverage and ID links. Unity runtime tests, playtests, legal/policy sign-off and release remain HOLD.

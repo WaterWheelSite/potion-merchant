@@ -1,0 +1,48 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-01-02",
+  "chapter": "CHP-01",
+  "site": "SITE-01",
+  "tier": "Easy",
+  "type": "story",
+  "sample": true,
+  "title": "The Thank-You That Wouldn't Leave",
+  "client": "CH-02",
+  "unlock_after": "LVL-01-01",
+  "request_text": "I never thanked him for staying. Then he was gone. Can you brew a thank-you that finally leaves the mouth?",
+  "surface_problem": "Brindle has carried an unsaid thank-you for the shop's previous keeper.",
+  "deeper_need": "He wants to turn guilt into a small, ordinary act of gratitude.",
+  "rule": {
+    "required_essences": [
+      "Voice",
+      "Spark"
+    ],
+    "forbidden_essences": [],
+    "temper": "Cool",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-019",
+    "ING-018"
+  ],
+  "alternate_solutions": [],
+  "teaches": "Reading the emotional need under the words; trusting two low-potency ingredients.",
+  "expected_minutes": 5,
+  "first_brew_3drop_target": 0.85,
+  "hints": {
+    "nudge": "Brindle needs Voice and Spark, blended Cool. A wish that was heard, and a quiet 'let's try'.",
+    "point": "Try Wellwish. It is a Voice ingredient with Cool Temper.",
+    "plan": "Base: Wellwish. Heart: Kindling Word. Both are Cool; Voice and Spark are covered; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-004",
+    "outro": "STB-005"
+  },
+  "music": "MUS-004",
+  "outcome": "Brindle writes three words on a slip of paper and tucks it under the old ledger. The ink glows once, then settles like it has finally arrived.",
+  "reward_text": "Recipe page: Wellwish & Kindling Word. Brindle's trust grows; a new shelf label appears in the shop."
+}

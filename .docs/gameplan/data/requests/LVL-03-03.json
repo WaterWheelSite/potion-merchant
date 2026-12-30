@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-03-03",
+  "chapter": "CHP-03",
+  "site": "SITE-03",
+  "tier": "Expert",
+  "type": "story",
+  "sample": true,
+  "title": "Morrow's First Smile",
+  "client": "CH-07",
+  "unlock_after": "LVL-03-02",
+  "request_text": "I have heard laughing through the clouds. What is it for? I would like to smile once, without frightening anyone.",
+  "surface_problem": "Morrow the giant has never smiled and is afraid his face will scare people.",
+  "deeper_need": "He wants a first, safe taste of joy before he asks for the whole thing.",
+  "rule": {
+    "required_essences": [
+      "Mirth",
+      "Warmth"
+    ],
+    "forbidden_essences": [
+      "Hush"
+    ],
+    "temper": "Cool",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-014",
+    "ING-012"
+  ],
+  "alternate_solutions": [],
+  "teaches": "A cross-chapter Cool pair: Cool Mirth and Cool Warmth. The obvious Warmth ingredients are the wrong Temper here; do not hush him.",
+  "expected_minutes": 10,
+  "first_brew_3drop_target": 0.45,
+  "hints": {
+    "nudge": "Morrow needs Mirth and Warmth, blended Cool, with no Hush. A cool, gentle smile, not a sleep potion.",
+    "point": "Try Ticklish Breeze from the Verge. It carries Mirth and Cool.",
+    "plan": "Base: Ticklish Breeze. Heart: Snowblanket. Both are Cool; Mirth and Warmth are covered; Hush is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-020",
+    "outro": "STB-021"
+  },
+  "music": "MUS-007",
+  "outcome": "Morrow's stone shoulders soften. One corner of his mouth lifts, then the other. A small rumble rolls through the cave, and he covers his mouth, delighted.",
+  "reward_text": "Chapter 3 complete. Shop restoration R3: the Ember Hearth Laboratory opens. Third letter points to the Gaiety Theatre. Echo Request EX-01 unlocked (Relax)."
+}

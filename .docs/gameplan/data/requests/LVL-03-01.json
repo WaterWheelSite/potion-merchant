@@ -1,0 +1,55 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-03-01",
+  "chapter": "CHP-03",
+  "site": "SITE-03",
+  "tier": "Medium",
+  "type": "story",
+  "sample": false,
+  "title": "Frostmere's Cold Hearth",
+  "client": "CH-05",
+  "unlock_after": "LVL-02-03",
+  "request_text": "Everyone is too cold to visit anyone. Even the soup freezes. Can you make the sky stop being so shut?",
+  "surface_problem": "Frostmere has been cut off and frozen since the mountain pass collapsed.",
+  "deeper_need": "Nico thinks warmth is a bigger fire; he needs people to come out and find each other.",
+  "rule": {
+    "required_essences": [
+      "Warmth",
+      "Rain"
+    ],
+    "forbidden_essences": [
+      "Hush"
+    ],
+    "temper": "Warm",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-009",
+    "ING-002"
+  ],
+  "alternate_solutions": [
+    [
+      "ING-010",
+      "ING-002"
+    ]
+  ],
+  "teaches": "Warmth and Rain at Warm Temper; a gentle thaw, not a lullaby. Embertear is an alternate Warmth source.",
+  "expected_minutes": 9,
+  "first_brew_3drop_target": 0.65,
+  "hints": {
+    "nudge": "Nico needs Warmth and Rain, blended Warm, with no Hush. The village should wake up, not settle down.",
+    "point": "Start with Dragon's Last Sigh. It carries Warmth and Warm Temper. Embertear works too.",
+    "plan": "Base: Dragon's Last Sigh. Heart: Thawdrop. Both are Warm; Warmth and Rain are covered; Hush is absent; two ingredients = 3 Dewdrops. Embertear + Thawdrop is also a 3-Dewdrop brew."
+  },
+  "story_beats": {
+    "intro": "STB-016",
+    "outro": "STB-017"
+  },
+  "music": "MUS-006",
+  "outcome": "Warm silver rain falls on Frostmere. Snow slides off roofs in soft sheets; doors open one by one; someone sets a huge soup pot in the square.",
+  "reward_text": "Recipe page: Dragon's Last Sigh & Thawdrop (alternate: Embertear & Thawdrop). Frostmere square joins the shop's visitor vignettes."
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-EX-01",
+  "chapter": "CHP-03",
+  "site": "SITE-01",
+  "tier": "Relax",
+  "type": "relax",
+  "sample": true,
+  "title": "A Rain That Knows Home",
+  "client": "CH-03",
+  "unlock_after": "LVL-03-03",
+  "request_text": "A little cloud has followed me home. It wants to know what a garden feels like. Can you make it rain somewhere soft?",
+  "surface_problem": "A small cloud has never touched a garden and wants to try being rain.",
+  "deeper_need": "A gentle, unhurried gift with no stakes: something that lands softly and stays.",
+  "rule": {
+    "required_essences": [
+      "Rain",
+      "Root"
+    ],
+    "forbidden_essences": [
+      "Spark"
+    ],
+    "temper": "Warm",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-002",
+    "ING-007"
+  ],
+  "alternate_solutions": [],
+  "teaches": "The same two Essences as the first request can ask for a different Temper. Relax content: no urgency, no scoring pressure, unlimited quiet experimentation.",
+  "expected_minutes": 6,
+  "first_brew_3drop_target": 0.8,
+  "hints": {
+    "nudge": "This little cloud needs Rain and Root, blended Warm, with no Spark. Soft rain that already knows where home is.",
+    "point": "Try Thawdrop from the mountain. It carries Rain and Warm Temper.",
+    "plan": "Base: Thawdrop. Heart: Threshold Stone. Both are Warm; Rain and Root are covered; Spark is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-033",
+    "outro": "STB-034"
+  },
+  "music": "MUS-004",
+  "outcome": "A pocket of warm rain drifts over the Rain Garden. The little cloud settles above the rosemary and stays, humming to itself.",
+  "reward_text": "Echo page: A Rain That Knows Home. The Restored Rain Garden overlay gains its resident cloud; nothing is gated behind this request."
+}

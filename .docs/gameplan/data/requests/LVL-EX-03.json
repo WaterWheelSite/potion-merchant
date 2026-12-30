@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-EX-03",
+  "chapter": "CHP-01",
+  "site": "SITE-01",
+  "tier": "Hard",
+  "type": "echo",
+  "sample": false,
+  "title": "The Well That Forgot Its Echo",
+  "client": "OBJ-008",
+  "unlock_after": "LVL-01-03",
+  "request_text": "People used to tell me secrets. Now I only hear my own echo. A voice that remembers being heard, and roots to hold it.",
+  "surface_problem": "Lantern Quay's old well has stopped answering the people who speak into it.",
+  "deeper_need": "It wants to feel useful again, as a listener and a keeper of small confidences.",
+  "rule": {
+    "required_essences": [
+      "Voice",
+      "Root"
+    ],
+    "forbidden_essences": [
+      "Rain"
+    ],
+    "temper": "Cool",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-019",
+    "ING-006"
+  ],
+  "alternate_solutions": [],
+  "teaches": "An optional Echo Request using two early ingredients at Cool Temper with a forbidden Rain.",
+  "expected_minutes": 8,
+  "first_brew_3drop_target": 0.55,
+  "hints": {
+    "nudge": "The well needs Voice and Root, blended Cool, with no Rain. A wish that was heard, and a seed that remembers home.",
+    "point": "Try Wellwish. It carries Voice and Cool.",
+    "plan": "Base: Wellwish. Heart: Hearthseed. Both are Cool; Voice and Root are covered; Rain is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-035",
+    "outro": "STB-036"
+  },
+  "music": "MUS-004",
+  "outcome": "The well answers Milo's greeting in Brindle's voice, then in Milo's own. A small fern of light curls up the stone wall inside it.",
+  "reward_text": "Echo page: The Well That Forgot Its Echo. The Journal records the restored well; no progression is gated behind this request."
+}

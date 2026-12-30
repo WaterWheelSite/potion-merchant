@@ -1,0 +1,57 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-04-03",
+  "chapter": "CHP-04",
+  "site": "SITE-05",
+  "tier": "Finale",
+  "type": "finale",
+  "sample": true,
+  "title": "The Original Essence",
+  "client": "CH-10",
+  "unlock_after": "LVL-04-02",
+  "request_text": "I am Orrin Vale. I kept every precious thing safe in glass. Brew the Original Essence from the four Keepsakes, and then tell me what kind of world deserves it.",
+  "surface_problem": "Orrin Vale, the First Merchant, has kept the Between's experiences sealed in the Quiet Archive to protect them, and the realm is fading.",
+  "deeper_need": "He needs to trust living people with what he loves instead of holding it still forever.",
+  "rule": {
+    "required_essences": [
+      "Rain",
+      "Dream",
+      "Warmth",
+      "Mirth"
+    ],
+    "forbidden_essences": [],
+    "temper": "Any",
+    "slots": [
+      4,
+      4
+    ],
+    "exact_keepsakes": [
+      "ING-001",
+      "ING-003",
+      "ING-009",
+      "ING-013"
+    ]
+  },
+  "canonical_solution": [
+    "ING-001",
+    "ING-003",
+    "ING-009",
+    "ING-013"
+  ],
+  "alternate_solutions": [],
+  "teaches": "Synthesis: the four Keepsakes are the four headline fragments from the journey. This is a ceremonial brew; the real decision comes after it.",
+  "expected_minutes": 12,
+  "first_brew_3drop_target": 0.95,
+  "hints": {
+    "nudge": "Place the four Keepsakes in the four slots: First Rain, Moonlight Dust, Dragon's Last Sigh, Echo of Laughter.",
+    "point": "The Base slot wants Bottle of First Rain. The other three Keepsakes go in Heart, Finish and Crown.",
+    "plan": "Base: Bottle of First Rain. Heart: Moonlight Dust. Finish: Dragon's Last Sigh. Crown: Echo of Laughter. Any order is valid; all four Keepsakes must be present."
+  },
+  "story_beats": {
+    "intro": "STB-027",
+    "outro": "STB-029"
+  },
+  "music": "MUS-012",
+  "outcome": "The Original Essence turns in the alembic like a small, patient sun. Orrin sets two empty vessels beside it and waits. The final choice opens on SCR-STORY-05.",
+  "reward_text": "Ending choice SCR-STORY-05: The Open Spring or The Many Hands. Both endings are saved; the other can be replayed from the Journal."
+}

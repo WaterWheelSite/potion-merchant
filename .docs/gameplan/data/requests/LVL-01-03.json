@@ -1,0 +1,50 @@
+{
+  "schema_version": "potion-request/1",
+  "id": "LVL-01-03",
+  "chapter": "CHP-01",
+  "site": "SITE-01",
+  "tier": "Medium",
+  "type": "story",
+  "sample": false,
+  "title": "A Lullaby for the Gargoyle",
+  "client": "CH-11",
+  "unlock_after": "LVL-01-02",
+  "request_text": "A hundred years on this roof. I would like one good sleep. Not silence, mind — a lullaby with a smile in it.",
+  "surface_problem": "Bram the roof gargoyle has guarded the shop for a century and cannot rest.",
+  "deeper_need": "He wants rest that feels friendly, not like being switched off.",
+  "rule": {
+    "required_essences": [
+      "Hush",
+      "Mirth"
+    ],
+    "forbidden_essences": [
+      "Spark"
+    ],
+    "temper": "Cool",
+    "slots": [
+      2,
+      3
+    ],
+    "exact_keepsakes": []
+  },
+  "canonical_solution": [
+    "ING-022",
+    "ING-014"
+  ],
+  "alternate_solutions": [],
+  "teaches": "Forbidden Essences: a brew can cover the right notes and still be wrong because of what it also carries.",
+  "expected_minutes": 7,
+  "first_brew_3drop_target": 0.75,
+  "hints": {
+    "nudge": "Bram needs Hush and Mirth, blended Cool, with no Spark. No wake-up call in this lullaby.",
+    "point": "Start with Hushfern. It carries Hush and Cool, and adds nothing forbidden.",
+    "plan": "Base: Hushfern. Heart: Ticklish Breeze. Both are Cool; Hush and Mirth are covered; Spark is absent; two ingredients = 3 Dewdrops."
+  },
+  "story_beats": {
+    "intro": "STB-006",
+    "outro": "STB-007"
+  },
+  "music": "MUS-004",
+  "outcome": "A cool mist curls around the roof. Bram yawns a stone yawn, smiles, and sleeps. A sealed letter slips from behind one ear and lands at Milo's feet.",
+  "reward_text": "Chapter 1 complete. Shop restoration R1: the Rain Garden wakes. First letter from the First Merchant (STB-007). Echo Request EX-03 unlocked."
+}
