@@ -234,7 +234,7 @@ Every screen below uses the layout conventions above; only screen-specific detai
 | Back behaviour | Esc/Back → Main Menu; no delete on back |
 | Edge cases | Double-click New Game debounced 300 ms and idempotent; corrupted slot shows "Recovered from backup" or "Unreadable"; unreadable slot is never auto-deleted; save write failure toast keeps old save |
 | Accessibility | Each slot is one labelled group ("Slot 1, Chapter 2, six of twelve requests…"); focus order slot 1→3→Back; Delete requires explicit Confirm; no colour-only status (text + icon) |
-| Analytics | `ANL-012`? No — `save_slot_selected` is not in the 24-event list; no event on load. `ANL-024` error_logged only if a slot fails to load and consent is on |
+| Analytics | No custom `save_slot_selected` event exists in the 24-event schema, and no event fires on slot load. `ANL-024` error_logged fires only if a slot fails to load and consent is On. |
 
 ### 7.4 `SCR-MENU-03` — Credits
 | Field | Content |
